@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="SkillCell" id="gTV-IL-0wX" customClass="SkillCell" customModule="compositional_layout" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="268" height="159"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="268" height="159"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" alignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="ARx-Bi-Ccx">
+                        <rect key="frame" x="8" y="8" width="252" height="131"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MMF-VL-qg1">
+                                <rect key="frame" x="0.0" y="55.333333333333336" width="84" height="20.333333333333336"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="b33-dt-tQH">
+                                <rect key="frame" x="84" y="55.333333333333336" width="84" height="20.333333333333336"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DZ5-cP-KXB">
+                                <rect key="frame" x="168" y="55.333333333333336" width="84" height="20.333333333333336"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                    </stackView>
+                    <progressView opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="750" progress="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="wp4-Cn-Agh">
+                        <rect key="frame" x="8" y="147" width="252" height="4"/>
+                    </progressView>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="wp4-Cn-Agh" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="8" id="Jvn-Rr-fjf"/>
+                <constraint firstAttribute="trailing" secondItem="ARx-Bi-Ccx" secondAttribute="trailing" constant="8" id="KIS-Ub-hog"/>
+                <constraint firstItem="ARx-Bi-Ccx" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="8" id="LJX-N7-JD9"/>
+                <constraint firstAttribute="bottom" secondItem="wp4-Cn-Agh" secondAttribute="bottom" constant="8" id="SXH-fS-40C"/>
+                <constraint firstItem="wp4-Cn-Agh" firstAttribute="top" secondItem="ARx-Bi-Ccx" secondAttribute="bottom" constant="8" id="UxW-wp-4Yq"/>
+                <constraint firstItem="ARx-Bi-Ccx" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="8" id="ynq-qn-2ey"/>
+                <constraint firstAttribute="trailing" secondItem="wp4-Cn-Agh" secondAttribute="trailing" constant="8" id="zaU-Sp-91d"/>
+            </constraints>
+            <size key="customSize" width="268" height="159"/>
+            <connections>
+                <outlet property="categoryLabel" destination="DZ5-cP-KXB" id="1cN-ru-cHh"/>
+                <outlet property="progressView" destination="wp4-Cn-Agh" id="Osd-T2-xdi"/>
+                <outlet property="skillLevelLabel" destination="b33-dt-tQH" id="iQN-op-Qmu"/>
+                <outlet property="skillNameLabel" destination="MMF-VL-qg1" id="zI5-xp-R6F"/>
+            </connections>
+            <point key="canvasLocation" x="206.10687022900763" y="58.098591549295776"/>
+        </collectionViewCell>
+    </objects>
+</document>
